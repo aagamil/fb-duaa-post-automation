@@ -1,13 +1,10 @@
 {
   "total_images": 170,
-  "pending": {
-    "index": 72,
-    "started_at": "2026-12-04T22:01:15.138655+00:00"
-  },
-  "current_index": 72,
+  "pending": null,
+  "current_index": 73,
   "last_post": {
-    "index": 71,
-    "photo_id": "122184460424819152",
-    "posted_at": "2026-12-03T16:37:20.024652+00:00"
+    "index": 72,
+    "photo_id": "122184558908819152",
+    "posted_at": "2026-12-04T22:01:20.737427+00:00"
   }
 }
