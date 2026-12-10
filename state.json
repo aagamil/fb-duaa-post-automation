@@ -1,6 +1,9 @@
 {
   "total_images": 170,
-  "pending": null,
+  "pending": {
+    "index": 77,
+    "started_at": "2026-12-10T05:04:12.296577+00:00"
+  },
   "current_index": 77,
   "last_post": {
     "index": 76,
